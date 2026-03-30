@@ -1,0 +1,3 @@
+PLANILHA_PATH = "../data/planilha.xlsx"
+API_KEY = "ALTERAR"
+PORT = 80
